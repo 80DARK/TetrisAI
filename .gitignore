@@ -1,0 +1,14 @@
+# Binarios y archivos de compilación
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+build/
+cmake-build-*/
+
+# Archivos del sistema / editor
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
